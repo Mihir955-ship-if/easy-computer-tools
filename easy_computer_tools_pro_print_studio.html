@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Easy Computer Tools — free photo, passport, signature and PDF utilities.">
+<title>Easy Computer Tools | Free Online Utilities</title>
+<style>
+:root{--bg:#08111f;--panel:#101d30;--ink:#eef4ff;--muted:#9aabc4;--line:#263852;--brand:#6d8cff;--brand2:#35d6b0;--soft:#172947;--shadow:0 18px 50px #0008}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#142b4b 0,transparent 38%),var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,Arial,sans-serif}
+header{background:#091426;color:#fff;border-bottom:1px solid #263852;padding:17px max(20px,calc((100% - 1160px)/2));display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:850;letter-spacing:-.5px}.logo span{color:#62dbc4}.tag{font-size:12px;color:#c7d2e8}
+nav{display:flex;gap:8px;flex-wrap:wrap}nav a{color:#e7edfa;text-decoration:none;font-size:13px;padding:7px 10px;border-radius:9px}nav a:hover{background:#ffffff18}
+main{max-width:1160px;margin:30px auto;padding:0 18px}.hero{background:linear-gradient(120deg,#173b91,#087e86);color:#fff;padding:30px;border-radius:20px;box-shadow:var(--shadow)}
+.hero h1{font-size:clamp(27px,4vw,40px);line-height:1.15;margin:0 0 10px}.hero p{max-width:720px;color:#e4f5ff;margin:0}
+.notice{margin:18px 0;background:#fff8e8;border:1px solid #f5dda7;color:#76520c;padding:12px 15px;border-radius:12px;font-size:13px}
+.tabs{display:flex;gap:10px;overflow-x:auto;flex-wrap:nowrap;margin:22px 0;padding:3px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:thin}.tab{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);background:#12223a;padding:12px 17px;border-radius:999px;cursor:pointer;font-weight:750;color:#dce8ff;transition:transform .2s,background .2s;white-space:nowrap}.tab:active{transform:scale(.96)}.tab.active{background:linear-gradient(110deg,#657fff,#27c5ae);color:#071525;border-color:transparent;box-shadow:0 8px 24px #436bff44}
+.panel{display:none;background:linear-gradient(145deg,#12223a,#0e1a2c);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.panel.active{display:block}
+h2{margin:0 0 5px;font-size:22px}.sub{color:var(--muted);margin:0 0 20px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.field{display:flex;flex-direction:column;gap:6px}.field label{font-size:13px;font-weight:750}.field input,.field select{width:100%;padding:11px;border:1px solid #344963;border-radius:12px;background:#0b1728;color:var(--ink);font:inherit}
+input[type=file]{padding:9px;background:#0b1728}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+button,.download{border:0;background:linear-gradient(110deg,#6d8cff,#32cbb2);color:#071525;padding:11px 16px;border-radius:10px;font-weight:750;cursor:pointer;font:inherit;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.secondary{background:#eaf0fb;color:#244078}button.green{background:var(--brand2)}button:disabled{opacity:.45;cursor:not-allowed}
+.preview{margin-top:16px;padding:14px;border:1px dashed #405875;border-radius:16px;min-height:120px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;color:var(--muted);background:#0b1728}
+.preview img{max-width:190px;max-height:210px;object-fit:contain;border:1px solid var(--line);background:white;padding:4px;border-radius:7px}
+.result{margin-top:14px;color:#087b61;font-weight:700;font-size:14px;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:22px 0}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px}.card b{display:block;margin-bottom:5px}.card small{color:var(--muted)}
+footer{max-width:1160px;margin:28px auto 0;padding:20px 18px 35px;color:var(--muted);font-size:12px}
+@media(max-width:700px){.grid,.cards{grid-template-columns:1fr}.hero{padding:23px}.panel{padding:16px}header{padding:15px 18px}}
+</style>
+</head>
+<body>
+<header><div><div class="logo">Easy <span>Computer</span> Tools</div><div class="tag">Smart Photo Studio • Print-ready tools • Browser-based</div></div><nav><a href="#tools">Tools</a><a href="#how">How it works</a><a href="#privacy">Privacy</a></nav></header>
+<main>
+<section class="hero"><h1>Your smart photo &amp; print studio,<br>built for everyday work.</h1><p>ছবি রিসাইজ, পাসপোর্ট সাইজ, সিগনেচার, ছবি মার্জ এবং PDF তৈরি করুন সহজেই। Swipe through tools, prepare studio-style photos and create print-ready sheets.</p></section>
+<div class="notice"><b>Important:</b> Photo dimensions shown here are editable starting presets, not a guarantee of official passport, visa or NID acceptance. Check the latest requirements of the relevant authority before printing or submitting. Your selected files are processed in your browser in these tools.</div>
+<section id="tools">
+<div class="tabs">
+<button class="tab active" data-tab="photo">Photo Resize</button><button class="tab" data-tab="bgremove">AI Background Remover</button><button class="tab" data-tab="merge">Photo Merge</button><button class="tab" data-tab="pdf">Images to PDF</button><button class="tab" data-tab="compress">Image Compress</button><button class="tab" data-tab="zip">Images to ZIP</button>
+</div>
+<div class="panel active" id="photo">
+<h2>Passport / Visa / NID / Signature Photo Maker</h2><p class="sub">Upload one image, choose a preset or enter custom dimensions, then download.</p>
+<div class="grid">
+<div class="field"><label>Upload photo / ছবি দিন</label><input id="photoFile" type="file" accept="image/*"></div>
+<div class="field"><label>Preset</label><select id="preset"><option value="413,531">Passport common 35×45 mm (413×531 px at 300 DPI)</option><option value="600,600">Square photo 2×2 inch (600×600 px at 300 DPI)</option><option value="300,300">NID square starter (300×300 px)</option><option value="300,100">Signature starter (300×100 px)</option><option value="custom">Custom dimensions</option></select></div>
+<div class="field"><label>Width (pixels)</label><input id="width" type="number" min="1" max="5000" value="413"></div>
+<div class="field"><label>Height (pixels)</label><input id="height" type="number" min="1" max="5000" value="531"></div>
+<div class="field"><label>Background</label><select id="bg"><option value="#ffffff">White</option><option value="#dceeff">Light blue</option><option value="#d9f2e5">Light green</option><option value="transparent">Transparent (PNG)</option></select></div>
+<div class="field"><label>Fit mode</label><select id="fit"><option value="cover">Fill frame (crop edges)</option><option value="contain">Fit entire image (may leave space)</option></select></div>
+</div>
+<div class="actions"><button id="makePhoto">Create photo</button><button class="secondary" id="downloadPhoto" disabled>Download JPG / PNG</button></div><div class="preview" id="photoPreview">Your processed photo will appear here.</div><div class="result" id="photoMsg"></div>
+<hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+<h2>Print Studio · প্রিন্ট শিট</h2>
+<p class="sub">প্রথমে Create photo করুন। এরপর কাগজ, কপি সংখ্যা ও মার্জিন বেছে নিয়ে Print Preview খুলুন।</p>
+<div class="grid">
+  <div class="field"><label>Paper size / কাগজ</label><select id="printPaper"><option value="A4">A4 · 210 × 297 mm</option><option value="4x6">Photo paper · 4 × 6 inch</option><option value="5x7">Photo paper · 5 × 7 inch</option><option value="letter">US Letter</option></select></div>
+  <div class="field"><label>Copies / ছবির সংখ্যা</label><select id="printCount"><option>1</option><option>2</option><option>4</option><option selected>6</option><option>8</option><option>10</option><option>12</option><option>16</option><option>20</option></select></div>
+  <div class="field"><label>Layout</label><select id="printLayout"><option value="auto">Auto fit (recommended)</option><option value="grid2">2 columns</option><option value="grid3">3 columns</option><option value="grid4">4 columns</option></select></div>
+  <div class="field"><label>Cutting marks</label><select id="cutMarks"><option value="yes">Show crop marks</option><option value="no">Hide crop marks</option></select></div>
+  <div class="field"><label>Page margin (mm)</label><select id="printMargin"><option value="3">3 mm</option><option value="5" selected>5 mm</option><option value="8">8 mm</option><option value="10">10 mm</option></select></div>
+  <div class="field"><label>Print quality note</label><select id="printDpi"><option value="300" selected>300 DPI · Photo quality</option><option value="200">200 DPI</option></select></div>
+</div>
+<div class="actions"><button id="printSheetBtn" class="green" disabled>Open Print Studio</button></div>
+<div class="hint">Printer model নির্বাচন ও paper tray নির্বাচন আপনার ফোন/কম্পিউটারের Print dialog-এ হবে। ওয়েবসাইট নিরাপত্তার কারণে সংযুক্ত সব printer নিজে থেকে শনাক্ত বা tray নিয়ন্ত্রণ করতে পারে না।</div>
+<div class="result" id="printMsg"></div>
+</div>
+<div class="panel" id="bgremove">
+<h2>AI Background Remover</h2>
+<p class="sub">ছবি আপলোড করুন। AI ব্রাউজারেই ব্যাকগ্রাউন্ড সরাবে—কোনো API key লাগবে না।</p>
+<div class="grid">
+  <div class="field"><label>Upload photo / ছবি দিন</label><input id="bgFile" type="file" accept="image/*"></div>
+  <div class="field"><label>New background / নতুন ব্যাকগ্রাউন্ড</label>
+    <select id="bgRemoveColor">
+      <option value="transparent">Transparent (PNG)</option>
+      <option value="#ffffff" selected>White / সাদা</option>
+      <option value="#dceeff">Light blue / হালকা নীল</option>
+      <option value="#d9f2e5">Light green / হালকা সবুজ</option>
+    </select>
+  </div>
+  <div class="field"><label>AI model</label>
+    <select id="bgModel">
+      <option value="isnet_quint8" selected>Small (lower download, faster)</option>
+      <option value="isnet_fp16">Medium (larger download)</option>
+    </select>
+  </div>
+</div>
+<div class="actions">
+  <button id="removeBgBtn">Remove Background with AI</button>
+  <button class="secondary" id="downloadBg" disabled>Download PNG / JPG</button>
+  <button class="green" id="sendToPhoto" disabled>Use in Passport Photo Maker</button>
+</div>
+<div style="height:10px;background:#e8edf5;border-radius:99px;overflow:hidden;margin-top:10px"><span id="aiProgressBar" style="display:block;height:100%;width:0;background:linear-gradient(90deg,#2457d6,#13a38b);transition:width .25s"></span></div>
+<div class="hint" id="aiProgressText" style="font-size:12px;color:var(--muted);margin-top:7px">প্রথমবার AI মডেল ডাউনলোড হতে সময় লাগতে পারে (প্রায় 40 MB বা বেশি)।</div>
+<div class="preview" id="bgPreview">AI result will appear here.</div>
+<div class="result" id="bgMsg"></div>
+</div>
+<div class="panel" id="merge">
+<h2>Merge Two Photos</h2><p class="sub">Combine two photos side-by-side or top-and-bottom into one downloadable image.</p>
+<div class="grid">
+<div class="field"><label>First image</label><input id="mergeA" type="file" accept="image/*"></div><div class="field"><label>Second image</label><input id="mergeB" type="file" accept="image/*"></div>
+<div class="field"><label>Layout</label><select id="layout"><option value="side">Side by side</option><option value="stack">Top and bottom</option></select></div>
+<div class="field"><label>Gap (pixels)</label><input id="gap" type="number" min="0" max="100" value="10"></div>
+</div><div class="actions"><button id="mergeBtn">Merge photos</button><button class="secondary" id="downloadMerge" disabled>Download merged image</button></div><div class="preview" id="mergePreview">Merged preview will appear here.</div><div class="result" id="mergeMsg"></div>
+</div>
+<div class="panel" id="pdf">
+<h2>Images to PDF</h2><p class="sub">Select multiple images and create a PDF with one image per page. Requires an internet connection to load the PDF library.</p>
+<div class="field"><label>Select images</label><input id="pdfFiles" type="file" accept="image/*" multiple></div>
+<div class="actions"><button id="pdfBtn">Create PDF</button></div><div class="result" id="pdfMsg"></div>
+</div>
+<div class="panel" id="compress">
+<h2>Image Compressor</h2><p class="sub">Reduce image file size by adjusting output quality. Output is JPEG.</p>
+<div class="grid"><div class="field"><label>Choose image</label><input id="compressFile" type="file" accept="image/*"></div><div class="field"><label>Quality: <span id="qualityLabel">75%</span></label><input id="quality" type="range" min="10" max="95" value="75"></div></div>
+<div class="actions"><button id="compressBtn">Compress image</button><button class="secondary" id="downloadCompress" disabled>Download compressed image</button></div><div class="preview" id="compressPreview">Compressed preview will appear here.</div><div class="result" id="compressMsg"></div>
+</div>
+<div class="panel" id="zip">
+<h2>Multiple Images to ZIP</h2><p class="sub">Bundle several images into one ZIP file. Requires an internet connection to load JSZip.</p>
+<div class="field"><label>Select multiple images</label><input id="zipFiles" type="file" accept="image/*" multiple></div>
+<div class="actions"><button id="zipBtn">Create ZIP</button></div><div class="result" id="zipMsg"></div>
+</div>
+</section>
+<div class="cards" id="how"><div class="card"><b>1. Choose a tool</b><small>Select photo resize, merge, compress, PDF or ZIP.</small></div><div class="card"><b>2. Add your files</b><small>Pick files from your phone or computer.</small></div><div class="card"><b>3. Download result</b><small>Preview the result and save it to your device.</small></div></div>
+<div class="notice" id="privacy"><b>Privacy note:</b> Photo resize, merge and compression happen locally in your browser. PDF and ZIP features load third-party JavaScript libraries from CDNs; selected files are processed in your browser by those libraries, not uploaded by this page. Do not use a shared/public computer for sensitive documents unless you trust the device.</div>
+</main>
+<footer>© <span id="year"></span> Easy Computer Tools. Free utility starter website. Always verify official photo specifications before use.</footer>
+<script type="module">
+import imglyRemoveBackground from "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm";
+const $=id=>document.getElementById(id); let photoBlob=null,mergeBlob=null,compressBlob=null;
+function loadImage(file){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{URL.revokeObjectURL(u);res(im)};im.onerror=rej;im.src=u})}
+function showBlob(blob,box){const url=URL.createObjectURL(blob);box.innerHTML='';const img=document.createElement('img');img.src=url;box.appendChild(img);return url}
+function download(blob,name){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)}
+function canvasBlob(c,type='image/jpeg',q=.92){return new Promise(r=>c.toBlob(r,type,q))}
+$('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab,.panel').forEach(x=>x.classList.remove('active'));b.classList.add('active');$(''+b.dataset.tab).classList.add('active')}));
+$('preset').addEventListener('change',()=>{if($('preset').value!=='custom'){const [w,h]=$('preset').value.split(',');$('width').value=w;$('height').value=h}});
+$('makePhoto').onclick=async()=>{try{const f=$('photoFile').files[0];if(!f)throw Error('Please select a photo first.');const w=+$('width').value,h=+$('height').value;if(!w||!h||w>5000||h>5000)throw Error('Enter valid dimensions (1–5000 px).');const im=await loadImage(f),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),bg=$('bg').value;if(bg!=='transparent'){x.fillStyle=bg;x.fillRect(0,0,w,h)}const scale=$('fit').value==='cover'?Math.max(w/im.width,h/im.height):Math.min(w/im.width,h/im.height),dw=im.width*scale,dh=im.height*scale;x.drawImage(im,(w-dw)/2,(h-dh)/2,dw,dh);photoBlob=await canvasBlob(c,bg==='transparent'?'image/png':'image/jpeg');showBlob(photoBlob,$('photoPreview'));$('downloadPhoto').disabled=false;if($('printSheetBtn'))$('printSheetBtn').disabled=false;$('photoMsg').textContent=`Ready: ${w} × ${h} px. Check the crop before downloading.`}catch(e){$('photoMsg').textContent=e.message}};
+$('downloadPhoto').onclick=()=>photoBlob&&download(photoBlob,'easy-computer-photo.'+($('bg').value==='transparent'?'png':'jpg'));
+$('mergeBtn').onclick=async()=>{try{const fa=$('mergeA').files[0],fb=$('mergeB').files[0];if(!fa||!fb)throw Error('Select both images.');const [a,b]=await Promise.all([loadImage(fa),loadImage(fb)]),gap=Math.min(100,Math.max(0,+$('gap').value||0)),side=$('layout').value==='side',w=side?a.width+b.width+gap:Math.max(a.width,b.width),h=side?Math.max(a.height,b.height):a.height+b.height+gap,c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);if(side){x.drawImage(a,0,0);x.drawImage(b,a.width+gap,0)}else{x.drawImage(a,0,0);x.drawImage(b,0,a.height+gap)}mergeBlob=await canvasBlob(c);showBlob(mergeBlob,$('mergePreview'));$('downloadMerge').disabled=false;$('mergeMsg').textContent=`Merged image: ${w} × ${h} px.`}catch(e){$('mergeMsg').textContent=e.message}};
+$('downloadMerge').onclick=()=>mergeBlob&&download(mergeBlob,'merged-photos.jpg');
+$('quality').oninput=()=>$('qualityLabel').textContent=$('quality').value+'%';
+$('compressBtn').onclick=async()=>{try{const f=$('compressFile').files[0];if(!f)throw Error('Choose an image.');const im=await loadImage(f),c=document.createElement('canvas');c.width=im.width;c.height=im.height;c.getContext('2d').drawImage(im,0,0);compressBlob=await canvasBlob(c,'image/jpeg',+$('quality').value/100);showBlob(compressBlob,$('compressPreview'));$('downloadCompress').disabled=false;$('compressMsg').textContent=`Original: ${(f.size/1024).toFixed(1)} KB · New: ${(compressBlob.size/1024).toFixed(1)} KB`;}catch(e){$('compressMsg').textContent=e.message}};
+$('downloadCompress').onclick=()=>compressBlob&&download(compressBlob,'compressed-image.jpg');
+async function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=()=>rej(Error('Could not load library. Check your internet connection.'));document.head.appendChild(s)})}
+$('pdfBtn').onclick=async()=>{try{const fs=[...$('pdfFiles').files];if(!fs.length)throw Error('Select one or more images.');$('pdfMsg').textContent='Preparing PDF…';if(!window.jspdf)await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');const {jsPDF}=window.jspdf,doc=new jsPDF({orientation:'portrait',unit:'mm',format:'a4'});for(let i=0;i<fs.length;i++){const im=await loadImage(fs[i]),c=document.createElement('canvas');c.width=im.width;c.height=im.height;c.getContext('2d').drawImage(im,0,0);const data=c.toDataURL('image/jpeg',.92);if(i)doc.addPage();const pw=190,ph=270,s=Math.min(pw/im.width,ph/im.height),w=im.width*s,h=im.height*s;doc.addImage(data,'JPEG',(210-w)/2,(297-h)/2,w,h)}doc.save('images-to-pdf.pdf');$('pdfMsg').textContent='PDF created and download started.'}catch(e){$('pdfMsg').textContent=e.message}};
+$('zipBtn').onclick=async()=>{try{const fs=[...$('zipFiles').files];if(!fs.length)throw Error('Select one or more images.');$('zipMsg').textContent='Preparing ZIP…';if(!window.JSZip)await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js');const z=new JSZip();fs.forEach((f,i)=>z.file(f.name||`image-${i+1}`,f));const blob=await z.generateAsync({type:'blob'});download(blob,'computer-shop-images.zip');$('zipMsg').textContent=`ZIP created with ${fs.length} file(s).`}catch(e){$('zipMsg').textContent=e.message}};
+
+let aiOutputBlob=null, aiPreviewUrl=null;
+function setAiProgress(percent,message){
+  $("aiProgressBar").style.width=Math.max(0,Math.min(100,percent))+"%";
+  $("aiProgressText").textContent=message;
+}
+function showAiBlob(blob){
+  if(aiPreviewUrl) URL.revokeObjectURL(aiPreviewUrl);
+  aiPreviewUrl=URL.createObjectURL(blob);
+  $("bgPreview").innerHTML="";
+  const img=document.createElement("img");
+  img.src=aiPreviewUrl;
+  img.alt="AI background removed preview";
+  $("bgPreview").appendChild(img);
+}
+async function makeAiBackground(blob,color){
+  if(color==="transparent") return blob;
+  const im=await loadImage(blob);
+  const c=document.createElement("canvas");
+  c.width=im.width;c.height=im.height;
+  const ctx=c.getContext("2d");
+  ctx.fillStyle=color;ctx.fillRect(0,0,c.width,c.height);
+  ctx.drawImage(im,0,0);
+  return await canvasBlob(c,"image/jpeg",.94);
+}
+$("removeBgBtn").onclick=async()=>{
+  try{
+    const file=$("bgFile").files[0];
+    if(!file) throw Error("আগে একটি ছবি নির্বাচন করুন।");
+    if(!file.type.startsWith("image/")) throw Error("শুধু image ফাইল নির্বাচন করুন।");
+    if(file.size>15*1024*1024) throw Error("ছবিটি 15 MB-এর চেয়ে বড়। ছোট ছবি ব্যবহার করুন।");
+    $("removeBgBtn").disabled=true;
+    $("downloadBg").disabled=true;
+    $("sendToPhoto").disabled=true;
+    $("bgMsg").textContent="AI প্রস্তুত হচ্ছে…";
+    setAiProgress(3,"AI library লোড হচ্ছে… প্রথমবার কিছুটা সময় লাগতে পারে।");
+    const model=$("bgModel").value;
+    const transparentBlob=await imglyRemoveBackground(file,{
+      model,
+      output:{format:"image/png",type:"foreground"},
+      progress:(key,current,total)=>{
+        const pct=total>0?Math.round((current/total)*85):10;
+        setAiProgress(pct,`AI model download/processing: ${key} (${current}/${total})`);
+      }
+    });
+    setAiProgress(90,"ব্যাকগ্রাউন্ড বসানো হচ্ছে…");
+    aiOutputBlob=await makeAiBackground(transparentBlob,$("bgRemoveColor").value);
+    showAiBlob(aiOutputBlob);
+    $("downloadBg").disabled=false;
+    $("sendToPhoto").disabled=false;
+    setAiProgress(100,"সম্পন্ন! এখন ডাউনলোড করতে বা Passport Photo Maker-এ পাঠাতে পারবেন।");
+    $("bgMsg").textContent="Background removed successfully. ছবির চুল/কান/কাঁধের প্রান্ত দেখে নিন—AI ফল সব ছবিতে নিখুঁত নাও হতে পারে।";
+  }catch(e){
+    console.error(e);
+    $("bgMsg").textContent="Background remove করা যায়নি: "+(e?.message||"Unknown error")+". ইন্টারনেট সংযোগ, ব্রাউজার ও ছবির সাইজ পরীক্ষা করুন।";
+    setAiProgress(0,"কাজটি ব্যর্থ হয়েছে। আবার চেষ্টা করুন।");
+  }finally{
+    $("removeBgBtn").disabled=false;
+  }
+};
+$("downloadBg").onclick=()=>{
+  if(!aiOutputBlob)return;
+  download(aiOutputBlob,$("bgRemoveColor").value==="transparent"?"background-removed.png":"background-removed.jpg");
+};
+$("sendToPhoto").onclick=()=>{
+  if(!aiOutputBlob)return;
+  const isTransparent=$("bgRemoveColor").value==="transparent";
+  const file=new File([aiOutputBlob],isTransparent?"ai-background-removed.png":"ai-background-removed.jpg",{type:aiOutputBlob.type});
+  const dt=new DataTransfer();dt.items.add(file);$("photoFile").files=dt.files;
+  $("bg").value=$("bgRemoveColor").value;
+  document.querySelectorAll(".tab,.panel").forEach(x=>x.classList.remove("active"));
+  document.querySelector('[data-tab="photo"]').classList.add("active");
+  $("photo").classList.add("active");
+  $("photoMsg").textContent="AI-processed image added. Select dimensions, then click Create photo.";
+};
+
+
+if($("printSheetBtn")){
+$("printSheetBtn").onclick=()=>{
+  if(!photoBlob){$("printMsg").textContent="আগে Create photo করুন।";return;}
+  const paper=$("printPaper").value, count=+$("printCount").value, margin=+$("printMargin").value;
+  const colsSel=$("printLayout").value;
+  const cols=colsSel==="grid2"?2:colsSel==="grid3"?3:colsSel==="grid4"?4:null;
+  const marks=$("cutMarks").value==="yes";
+  const dims={A4:["210mm","297mm"],"4x6":["101.6mm","152.4mm"],"5x7":["127mm","177.8mm"],letter:["215.9mm","279.4mm"]}[paper];
+  const url=URL.createObjectURL(photoBlob);
+  const page=window.open("","_blank");
+  if(!page){$("printMsg").textContent="Popup blocked. Browser settings থেকে pop-up allow করে আবার চেষ্টা করুন।";return;}
+  const gridCols=cols||Math.ceil(Math.sqrt(count));
+  const cells=Array.from({length:count},()=>`<div class="photo ${marks?"marks":""}"><img src="${url}"></div>`).join("");
+  page.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>Easy Computer Tools - Print Sheet</title>
+  <style>
+  @page{size:${dims[0]} ${dims[1]};margin:0}
+  *{box-sizing:border-box}html,body{margin:0;padding:0;background:#fff;font-family:Arial,sans-serif}
+  .sheet{width:${dims[0]};min-height:${dims[1]};padding:${margin}mm;display:grid;grid-template-columns:repeat(${gridCols},max-content);grid-auto-rows:max-content;gap:3mm;align-content:start;justify-content:center}
+  .photo{position:relative;overflow:visible;break-inside:avoid}
+  .photo img{display:block;width:${+$("width").value/300*25.4}mm;height:${+$("height").value/300*25.4}mm;object-fit:fill}
+  .marks:before,.marks:after{content:"";position:absolute;inset:-1.5mm;pointer-events:none;background:linear-gradient(#111,#111) left top/3mm .15mm no-repeat,linear-gradient(#111,#111) left top/.15mm 3mm no-repeat,linear-gradient(#111,#111) right top/3mm .15mm no-repeat,linear-gradient(#111,#111) right top/.15mm 3mm no-repeat,linear-gradient(#111,#111) left bottom/3mm .15mm no-repeat,linear-gradient(#111,#111) left bottom/.15mm 3mm no-repeat,linear-gradient(#111,#111) right bottom/3mm .15mm no-repeat,linear-gradient(#111,#111) right bottom/.15mm 3mm no-repeat}
+  @media screen{body{background:#e8edf5;padding:20px}.sheet{margin:0 auto;box-shadow:0 4px 28px #0002}}
+  @media print{body{padding:0}.sheet{box-shadow:none}}
+  </style></head><body><main class="sheet">${cells}</main><script>window.onload=()=>setTimeout(()=>window.print(),500)<\/script></body></html>`);
+  page.document.close();
+  $("printMsg").textContent="Print preview খোলা হয়েছে। Print dialog-এ সঠিক printer, paper size, tray এবং Actual size/100% বেছে নিন।";
+};
+}
+
+</script>
+</body></html>
